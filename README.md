@@ -1,6 +1,5 @@
 # AI-Augmented HPC Management: Autonomous Scaling and Intelligent Diagnostics
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohit-pawaskar-ba5239331)
 
 This project implements an intelligent, self-governing High-Performance Computing (HPC) management layer. It integrates **Ansible-driven automation** for infrastructure with **AI-powered Python agents** that monitor, scale, and diagnose Slurm cluster activities in real-time.
 
